@@ -1,0 +1,14 @@
+{
+  "name": "talentsync-smart-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TalentSync – Smart Portfolio & Resume Builder (MERN)",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "node dev.js"
+  }
+}
+
